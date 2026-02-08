@@ -1,0 +1,71 @@
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    #e0e0e0 25%,
+    #f5f5f5 37%,
+    #e0e0e0 63%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.4s infinite;
+  border-radius: 6px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+.skeleton-logo {
+  width: 140px;
+  height: 28px;
+  margin-bottom: 10px;
+}
+
+.skeleton-paragraph {
+  width: 100%;
+  height: 50px;
+}
+
+.skeleton-small {
+  width: 100px;
+  height: 16px;
+  margin-bottom: 12px;
+}
+
+.skeleton-link {
+  display: block;
+  width: 80px;
+  height: 14px;
+  margin-bottom: 8px;
+}
+
+.skeleton-line {
+  width: 100%;
+  height: 14px;
+  margin-bottom: 8px;
+}
+
+.skeleton-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.skeleton-input {
+  width: 160px;
+  height: 36px;
+}
+
+.skeleton-button {
+  width: 90px;
+  height: 36px;
+}
+
+.skeleton-footer-text {
+  width: 220px;
+  height: 14px;
+}

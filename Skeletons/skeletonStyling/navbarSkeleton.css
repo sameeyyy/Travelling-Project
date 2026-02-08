@@ -1,0 +1,41 @@
+/* Skeleton animation */
+.skeleton {
+  background-color: #ddd;
+  border-radius: 4px;
+  display: inline-block;
+  height: 20px;
+  width: 80px;
+  animation: pulse 1.5s infinite;
+}
+
+.logo-skeleton {
+  width: 120px;
+  height: 40px;
+  margin-right: 20px;
+}
+
+.navbar-links-skeleton ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar-links-skeleton li {
+  width: 80px;
+  height: 20px;
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+  100% {
+    opacity: 1;
+  }
+}

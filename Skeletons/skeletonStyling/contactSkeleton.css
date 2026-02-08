@@ -1,0 +1,77 @@
+.skeleton {
+    position: relative;
+    overflow: hidden;
+    background-color: #e0e0e0;
+    border-radius: 8px;
+}
+
+.skeleton::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: -150px;
+    height: 100%;
+    width: 150px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+.skeleton-text {
+    height: 20px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+.skeleton-text.title {
+    height: 40px;
+    width: 60%;
+    margin: 0 auto 15px;
+}
+
+.skeleton-text.subtitle {
+    height: 20px;
+    width: 40%;
+    margin: 0 auto 30px;
+}
+
+.skeleton-text.form-title {
+    height: 25px;
+    width: 50%;
+    margin-bottom: 20px;
+}
+
+.skeleton-input {
+    height: 40px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.skeleton-textarea {
+    height: 100px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.skeleton-button {
+    height: 45px;
+    width: 40%;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+.skeleton-map {
+    height: 250px;
+    width: 100%;
+    border-radius: 12px;
+}
